@@ -1,0 +1,6 @@
+pandas
+numpy
+scikit-learn
+scipy
+joblib
+gradio==6.33.0

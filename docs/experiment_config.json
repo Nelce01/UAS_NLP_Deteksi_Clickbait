@@ -1,0 +1,13 @@
+{
+    "dataset": "CLICK-ID",
+    "representasi_fitur": "TF-IDF",
+    "ngram_range": [
+        1,
+        2
+    ],
+    "model_terpilih": "Logistic Regression",
+    "random_state": 42,
+    "accuracy_test": 0.7775551102204409,
+    "macro_f1_test": 0.7620616824615707,
+    "tanggal_eksperimen": "2026-12-16"
+}

@@ -1,0 +1,8 @@
+{
+    "jumlah_feedback_digunakan": 1,
+    "akurasi_awal": 0.767845,
+    "akurasi_pembaruan": 0.7671781187458305,
+    "macro_f1_awal": 0.751991,
+    "macro_f1_pembaruan": 0.7511886468236246,
+    "keputusan": "Model awal dipertahankan karena hasil validasi lebih baik."
+}
