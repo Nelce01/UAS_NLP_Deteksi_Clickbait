@@ -1,0 +1,22 @@
+{
+    "model_name": "Logistic Regression",
+    "model_version": "1.0.0",
+    "model_status": "Model utama terpilih",
+    "dataset": "CLICK-ID",
+    "dataset_source": "https://doi.org/10.17632/k42j7x2kpn.1",
+    "feature_extraction": "TF-IDF",
+    "ngram_range": [
+        1,
+        2
+    ],
+    "number_of_features": 89055,
+    "random_state": 42,
+    "accuracy_test": 0.7775551102204409,
+    "macro_f1_test": 0.7620616824615707,
+    "experiment_date": "2026-12-16",
+    "python_version": "3.13.18",
+    "scikit_learn_version": "1.6.1",
+    "model_file": "models/model_logistic_regression.pkl",
+    "vectorizer_file": "models/tfidf_vectorizer.pkl",
+    "label_mapping_file": "docs/label_mapping.json"
+}

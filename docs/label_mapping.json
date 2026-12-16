@@ -1,0 +1,14 @@
+{
+    "classes_order": [
+        "clickbait",
+        "non-clickbait"
+    ],
+    "label_description": {
+        "clickbait": "Judul berita yang diklasifikasikan sebagai clickbait.",
+        "non-clickbait": "Judul berita yang diklasifikasikan sebagai non-clickbait."
+    },
+    "probability_order": [
+        "clickbait",
+        "non-clickbait"
+    ]
+}

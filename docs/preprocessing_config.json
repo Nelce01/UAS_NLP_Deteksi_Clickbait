@@ -1,0 +1,27 @@
+{
+    "preprocessing_function": "preprocess_judul",
+    "rules": [
+        "Mengubah HTML entity menjadi karakter yang sesuai menggunakan html.unescape.",
+        "Menghapus tag HTML menggunakan regex <[^>]+>.",
+        "Mengubah seluruh teks menjadi huruf kecil.",
+        "Menghapus spasi berlebih dan merapikan whitespace."
+    ],
+    "preserved_elements": [
+        "Angka",
+        "Tanda baca",
+        "Kata negasi",
+        "Nama entitas"
+    ],
+    "not_applied": [
+        "Stopword removal",
+        "Stemming"
+    ],
+    "implementation": {
+        "html_unescape": true,
+        "remove_html_tags": true,
+        "lowercase": true,
+        "normalize_whitespace": true,
+        "stopword_removal": false,
+        "stemming": false
+    }
+}
